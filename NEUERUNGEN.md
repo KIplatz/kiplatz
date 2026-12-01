@@ -6,6 +6,7 @@ Quelle und alle Einzelheiten: https://kiplatz.at/neu/ (English: https://kiplatz.
 
 ## 24. November 2026
 
+- Nach einem Update startet KIplatz verlässlich wieder. Vorher konnte sich das Fenster schließen, bevor die neue Version gestartet war, und KIplatz blieb aus, bis jemand es von Hand öffnete.
 - Der Antwortspeicher füllt sich wieder. Vorher prüften die PCs wochenalte Antwort-Entwürfe gegen, die danach sofort als veraltet wegfielen; jetzt schreibt ein PC mit dem aktuellen Programm sie neu, und häufige Fragen kommen wieder sofort.
 - Wird KIplatz neu ausgerollt, bleiben die gespeicherten Antworten jetzt erhalten, außer die Änderung betrifft genau sie. Häufige Fragen kommen so wieder sofort aus dem Antwortspeicher.
 - Römische Zahlen rechnet KIplatz jetzt in beide Richtungen selbst und schlüsselt sie auf, etwa 2024 = MMXXIV (MM = 2000, XX = 20, IV = 4).
